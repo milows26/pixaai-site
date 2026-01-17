@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>PixaAI Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+
+  <!-- Decap CMS -->
+  <script src="https://unpkg.com/decap-cms@latest/dist/decap-cms.js"></script>
+
+  <!-- LOCAL BACKEND (POVINNÉ) -->
+  <script src="https://unpkg.com/decap-cms-local-backend@latest/dist/index.js"></script>
+  <script>
+    CMS.init({
+      backend: {
+        name: 'local'
+      }
+    })
+  </script>
+
+</body>
+</html>

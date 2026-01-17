@@ -1,0 +1,17 @@
+backend:
+  name: local
+
+local_backend: true
+
+collections:
+  - name: "landing"
+    label: "Landing Page"
+    files:
+      - name: "home"
+        label: "Homepage"
+        file: "content/landing.json"
+        fields:
+          - { label: "Hlavní nadpis", name: "hero_title", widget: "string" }
+          - { label: "Podnadpis", name: "hero_subtitle", widget: "text" }
+          - { label: "Text tlačítka", name: "hero_button", widget: "string" }
+          - { label: "Odkaz tlačítka", name: "hero_button_link", widget: "string" }

@@ -1,0 +1,19 @@
+backend:
+  name: local
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "landing"
+    label: "Landing page"
+    files:
+      - label: "Hero sekce"
+        name: "hero"
+        file: "content/landing.json"
+        format: "json"
+        fields:
+          - { label: "Titulek", name: "hero_title", widget: "string" }
+          - { label: "Podtitulek", name: "hero_subtitle", widget: "string" }
+          - { label: "Text tlačítka", name: "hero_button", widget: "string" }
+          - { label: "Odkaz tlačítka", name: "hero_button_link", widget: "string" }
